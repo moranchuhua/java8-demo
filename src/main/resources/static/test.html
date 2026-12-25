@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>接口测试 · Java 8 Demo</title>
+    <link rel="stylesheet" href="css/test.css">
+    <script defer src="js/test.js"></script>
+</head>
+<body>
+<header>
+    <div class="row">
+        <strong><span class="logo">&gt;_</span> Java 8 Demo</strong>
+        <span id="service" role="status">检测中</span>
+    </div>
+</header>
+<main>
+    <h1>接口测试</h1>
+    <p>发送一段文本，检查服务端返回的原文和响应耗时。</p>
+    <form action="api/test/echo" method="post">
+        <div class="endpoint"><b>POST</b><code>/api/test/echo</code></div>
+        <label for="text">测试内容</label>
+        <textarea id="text" rows="3" placeholder="输入要回显的文本" required>Hello Java 8</textarea>
+        <button type="submit">发送请求 <span aria-hidden="true">↗</span></button>
+        <button type="reset">清空</button>
+    </form>
+    <section aria-live="polite">
+        <div class="row">
+            <h2>响应结果</h2>
+            <span id="meta"></span>
+        </div>
+        <pre id="result">等待发送请求…</pre>
+    </section>
+</main>
+</body>
+</html>
